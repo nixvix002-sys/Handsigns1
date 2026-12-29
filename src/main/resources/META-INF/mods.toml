@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="handsigns"
+version="1.0.0"
+displayName="Hand Signs"
+displayTest="IGNORE_ALL_VERSION"
+description="Show hand gestures with ragdoll hands."
